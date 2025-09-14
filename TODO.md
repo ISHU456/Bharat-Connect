@@ -1,0 +1,3 @@
+- [x] Update templates/posts/home.html to add image preview functionality
+- [x] Update templates/posts/post_form.html to add image preview functionality
+- [ ] Test the image preview on the home post form
